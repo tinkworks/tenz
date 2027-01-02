@@ -22,6 +22,9 @@ Rust-native GPU tensors on Rune's `rune-gpu`: kernels, a burn backend, and safet
 cargo fmt --check && cargo lint && cargo t
 ```
 
+The library is built with the Rust in `rust-toolchain.toml` and promises an older one, `rust-version`, for apps on Rune's
+version. CI compiles it with that one too (`cargo +1.99.1 check`): use nothing newer.
+
 CI also runs `cargo deny`, repo-rules (`repo-rules.toml`), lock-rules, `cargo shear`, actionlint, zizmor,
 shellcheck and typos. `ci` is the one check to require. `ci/tools.txt` and `ci/tools.sha256` pin repo-rules and
 lock-rules, released binaries that `scripts/pinned-binary.sh` downloads and checks; they are copied from the
